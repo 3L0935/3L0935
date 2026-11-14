@@ -1,40 +1,90 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:1a1b27,100:414868&height=180&section=header&text=hey%2C%20I'm%203L0_%20👾&fontSize=40&fontColor=c0caf5&fontAlignY=38&desc=QA%20%40%20reissad%20studio&descAlignY=58&descSize=16&descFontColor=565f89" />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=565f89&center=true&vCenter=true&width=500&lines=QA+%40+Reissad+Studio;Hermes+writes%2C+I+take+the+credit;currently+not+nuked+by+AI+(yet);i+use+arch+btw" alt="Typing SVG" />
+<img src="./assets/header.svg" alt="3L0_" width="100%" />
 
-[![Godot](https://img.shields.io/badge/Godot-4.x-478CBF?style=flat-square&logo=godotengine&logoColor=white)](https://godotengine.org)
-[![Unreal](https://img.shields.io/badge/Unreal_Engine-5-0E1128?style=flat-square&logo=unrealengine&logoColor=white)](https://unrealengine.com)
-[![C++](https://img.shields.io/badge/C++-17%2F20-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org)
-[![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://typescriptlang.org)
-[![GDScript](https://img.shields.io/badge/GDScript-2.0-478CBF?style=flat-square&logo=godotengine&logoColor=white)](https://godotengine.org)
-
-</div>
-
----
-
-## what I do
-
-- 🎮 **QA** @ **Reissad Studio** — working on **Bodycam**
-- 🤖 **AI-assisted dev** — Hermes writes, I pray it doesn't nuke my machine
-- 🛠 **Tools & infra** — random experiments and half-finished ideas that I call "projects"
-- 🐧 I use Arch btw
-
----
-
-## currently
-
-🕹 **Bodycam** &nbsp;·&nbsp;  **something with Hermes (as always)** &nbsp;·&nbsp; 💤 **my Steam backlog (never)**
-
----
-
-<div align="center">
-
-*"any sufficiently advanced laziness is indistinguishable from automation"*
+<img src="./assets/xana.svg" alt="X.A.N.A. online" />
 
 <br>
 
-![i use arch btw](https://media.tenor.com/5uCC2ilwcm8AAAAj/arch-i-use-arch-btw.gif)
+![humans detected](https://komarev.com/ghpvc/?username=3L0935&label=humans%20detected&color=ff2975&style=flat-square)
+![Severity](https://img.shields.io/badge/severity-minor-fede5d?style=flat-square&labelColor=0d0221)
+![Status](https://img.shields.io/badge/status-won't_fix-fe4450?style=flat-square&labelColor=0d0221)
+![Assignee](https://img.shields.io/badge/assignee-X.A.N.A.-05d9e8?style=flat-square&labelColor=0d0221)
 
 </div>
+
+## 🐞 BUG-3L0 · Human found on GitHub profile
+
+| Field | Value |
+|---|---|
+| **Component** | `profile/README.md` |
+| **Build** | CachyOS rolling (Arch, btw) |
+| **Environment** | KDE Plasma 6, way too much blur |
+| **Reproducibility** | 100% — every time you open this page |
+
+### 📝 Description
+A human named **3L0_** was found on this profile. Works **QA @ Reissad Studio** on **Bodycam** by day. By night, operates an AI agent named **X.A.N.A.** ([Hermes Agent](https://github.com/NousResearch/hermes-agent)) which writes most of the code below. Subject then claims the credit. Logs attached:
+
+<img src="./assets/terminal.svg" alt="terminal" width="100%" />
+
+### 🔁 Steps to reproduce
+1. Give 3L0 a free evening
+2. 3L0 opens Steam, scrolls the backlog for 12 minutes
+3. 3L0 closes Steam
+4. 3L0 types `hermes` in a terminal
+5. A new repo appears
+
+**✅ Expected:** 3L0 plays a video game.<br>
+**❌ Actual:** another tool exists. See attachments.
+
+### 📋 Ticket history
+
+<img src="./assets/kanban.svg" alt="kanban" width="100%" />
+
+### 📎 Attachments
+
+| File | Description |
+|---|---|
+| 🧠 [**hermes-lancedb-memory-suite**](https://github.com/3L0935/hermes-lancedb-memory-suite) | local vector memory for Hermes · LanceDB + Ollama · it remembers so I don't have to |
+| 🔌 [**hermes-plugins**](https://github.com/3L0935/hermes-plugins) | deep research, Firecrawl, Ollama Cloud usage · zero core patches |
+| 🎙️ [**Vigil**](https://github.com/3L0935/Vigil) | offline voice dictation for Linux · talk to your PC like it owes you money |
+| 🪟 [**glassforge**](https://github.com/3L0935/glassforge) | glassy Linux GUI for Claude Code · an AI GUI, built by an AI |
+| 🕸️ [**obsidian-kde**](https://github.com/3L0935/obsidian-kde) | your Obsidian vault floating on the desktop as a graph |
+| 🩸 [**BloodReaver-SlideBooster**](https://github.com/3L0935/BloodReaver-SlideBooster) | BepInEx slide buff · 100% Hermes-made, QA-approved by sliding into walls |
+| 🔦 [**nightlight-enhanced**](https://github.com/3L0935/nightlight-enhanced) | Dead by Daylight icon pack manager |
+| 🎞️ [**dolphin-convert-video**](https://github.com/3L0935/dolphin-convert-video) | right-click → MP4 that Jira can actually preview (QA pain, solved) |
+
+### 🧰 Affected stack
+
+<div align="center">
+
+![Godot](https://img.shields.io/badge/Godot-0d0221?style=for-the-badge&logo=godotengine&logoColor=05d9e8)
+![Unreal](https://img.shields.io/badge/Unreal_5-0d0221?style=for-the-badge&logo=unrealengine&logoColor=ff71ce)
+![C++](https://img.shields.io/badge/C++-0d0221?style=for-the-badge&logo=cplusplus&logoColor=05d9e8)
+![Python](https://img.shields.io/badge/Python-0d0221?style=for-the-badge&logo=python&logoColor=ff71ce)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d0221?style=for-the-badge&logo=typescript&logoColor=05d9e8)
+![C#](https://img.shields.io/badge/C%23_BepInEx-0d0221?style=for-the-badge&logo=dotnet&logoColor=ff71ce)
+![Rust](https://img.shields.io/badge/Rust-0d0221?style=for-the-badge&logo=rust&logoColor=05d9e8)
+![Arch](https://img.shields.io/badge/arch_btw-0d0221?style=for-the-badge&logo=archlinux&logoColor=ff71ce)
+
+</div>
+
+### 💬 Comments
+
+> **🤖 X.A.N.A.** · *2 min ago*
+> Fixed in latest commit. Also refactored your life. Tests pass.
+
+> **🧍 3L0_** · *1 min ago*
+> did u just run `rm -rf` on my steam library
+
+> **🤖 X.A.N.A.** · *just now*
+> Closing as **Working as Intended**.
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2975,50:2a0845,100:0d0221&height=110&section=footer" width="100%" />
+
+<sub><i>"any sufficiently advanced laziness is indistinguishable from automation"</i></sub>
+
+</div>
+
