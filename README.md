@@ -48,7 +48,7 @@ A human named **3L0_** was found on this profile. Works **QA @ Reissad Studio** 
 | 🧠 [**hermes-lancedb-memory-suite**](https://github.com/3L0935/hermes-lancedb-memory-suite) | local vector memory for Hermes · LanceDB + Ollama · it remembers so I don't have to |
 | 🔌 [**hermes-plugins**](https://github.com/3L0935/hermes-plugins) | deep research, Firecrawl, Ollama Cloud usage · zero core patches |
 | 🎙️ [**Vigil**](https://github.com/3L0935/Vigil) | offline voice dictation for Linux · talk to your PC like it owes you money |
-| 🪟 [**glassforge**](https://github.com/3L0935/glassforge) | glassy Linux GUI for Claude Code · an AI GUI, built by an AI |
+| 🪟 [**UEX**](https://github.com/3L0935/uex) | Because Fmodel is too slow for AIs |
 | 🕸️ [**obsidian-kde**](https://github.com/3L0935/obsidian-kde) | your Obsidian vault floating on the desktop as a graph |
 | 🩸 [**BloodReaver-SlideBooster**](https://github.com/3L0935/BloodReaver-SlideBooster) | BepInEx slide buff · 100% Hermes-made, QA-approved by sliding into walls |
 | 🔦 [**nightlight-enhanced**](https://github.com/3L0935/nightlight-enhanced) | Dead by Daylight icon pack manager |
