@@ -6,7 +6,7 @@
   <img src="./assets/terminal.svg" width="100%" alt="whoami: 3L0_, community manager at Reissad Studio (Bodycam). FPV, game modding, KDE ricing. Every commit here is written by X.A.N.A. (Hermes Agent).">
 </p>
 
-<img src="./assets/towers.svg" width="100%" alt="towers: pink tower = pushed in the last 30 days">
+<img src="./assets/towers.svg" width="100%" alt="towers: activated tower = pushed in the last 30 days">
 
 <!-- towers:start (state rewritten daily by .github/workflows/towers.yml) -->
 <p align="center">

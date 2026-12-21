@@ -348,7 +348,7 @@ REPOS = [
 ]
 
 if __name__ == "__main__":
-    hero(); terminal(); section("towers.svg", "towers", "pink tower = pushed in the last 30 days")
+    hero(); terminal(); section("towers.svg", "towers", "activated tower = pushed in the last 30 days")
     # both states per repo; the daily workflow points README.md at the right one
     for r in REPOS:
         card(*r[:6], True)
