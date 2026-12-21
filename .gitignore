@@ -1,0 +1,4 @@
+mockups/
+.impeccable/
+src/build/fonts/*.w[0-9]*.ttf
+__pycache__/

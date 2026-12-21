@@ -1,0 +1,47 @@
+name: towers
+
+# Points each project card at its "on" (pushed in the last DAYS days) or "off" asset.
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  towers:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DAYS: "30"
+      OWNER: 3L0935
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update tower states
+        run: |
+          set -euo pipefail
+          now=$(date +%s)
+          repos=$(grep -oE 'assets/cards/[^"]+\.(on|off)\.svg' README.md | sed -E 's#assets/cards/(.+)\.(on|off)\.svg#\1#')
+          for r in $repos; do
+            pushed=$(gh api "repos/$OWNER/$r" --jq .pushed_at)
+            age=$(( (now - $(date -d "$pushed" +%s)) / 86400 ))
+            state=off; [ "$age" -lt "$DAYS" ] && state=on
+            echo "$r: last push $age days ago -> $state"
+            sed -i -E "s#assets/cards/$r\.(on|off)\.svg#assets/cards/$r.$state.svg#" README.md
+          done
+
+      - name: Keep the schedule alive
+        # GitHub disables cron workflows after 60 days without repo activity
+        run: |
+          last=$(git log -1 --format=%ct)
+          if [ $(( ($(date +%s) - last) / 86400 )) -ge 50 ]; then date -u +%F > .github/towers-heartbeat; fi
+
+      - name: Commit
+        run: |
+          if git diff --quiet; then echo "no change"; exit 0; fi
+          git config user.name "X.A.N.A."
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "towers: refresh activity states"
+          git push
