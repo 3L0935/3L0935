@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/3L0935/hermes-lancedb-memory-suite"><img src="./assets/cards/hermes-lancedb-memory-suite.on.svg" width="49%" alt="hermes-lancedb-memory-suite: local vector memory for Hermes Agent"></a>
   <a href="https://github.com/3L0935/hermes-plugins"><img src="./assets/cards/hermes-plugins.off.svg" width="49%" alt="hermes-plugins: deep research, Firecrawl, Ollama usage"></a>
-  <a href="https://github.com/3L0935/uex"><img src="./assets/cards/uex.on.svg" width="49%" alt="uex: headless UE4/UE5 asset extractor for AI agents"></a>
+  <a href="https://github.com/3L0935/uex"><img src="./assets/cards/uex.off.svg" width="49%" alt="uex: headless UE4/UE5 asset extractor for AI agents"></a>
   <a href="https://github.com/3L0935/Vigil"><img src="./assets/cards/Vigil.off.svg" width="49%" alt="Vigil: offline voice dictation for Linux"></a>
   <a href="https://github.com/3L0935/neon-glass-widgets"><img src="./assets/cards/neon-glass-widgets.on.svg" width="49%" alt="neon-glass-widgets: KDE Plasma 6 widgets"></a>
   <a href="https://github.com/3L0935/glass-lagoon-theme"><img src="./assets/cards/glass-lagoon-theme.on.svg" width="49%" alt="glass-lagoon-theme: KDE Plasma 6 theme"></a>
